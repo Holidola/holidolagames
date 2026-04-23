@@ -1,0 +1,13 @@
+TOKEN = "8206498510:AAE6_xYhRKXv2tmSMm-dnqIV7QuDiJ7wtRM" # Токен бота
+CHANNEL_ID = -1003516820443 # ID канала со ставками
+ADMINS = 7824776586 # ID админов
+CRYPTOPAY_TOKEN = "572118:AAYzQmQ79yetdb7KpU6pp8HMQuBluky2HRk" # Тут CryptoPay токен
+WIN_IMAGE = "win.jpeg" # Название файла с картинкой выигрыша
+LOSE_IMAGE = "lose.jpeg" # Название файла с картинкой проигрыша
+LOGS_ID = -1003948519969 # ID канала с оплатами
+RULES_LINK = "https://t.me/skladmaterialov" # Ссылка на канал с правилами
+NEWS_LINK = "https://t.me/skladmaterialov" # Ссылка на новостной канал
+OWNER_LINK = "https://t.me/skladmaterialov" # Ссылка на владельца/поддержку
+PEREHOD_LINK = "https://t.me/cube_bet_cas" # Ссылка на переходник
+BETS_LINK = "https://t.me/skladmaterialov" # Ссылка на канал ставок
+CASINO_NAME = "skladmaterialov" # Название казино
